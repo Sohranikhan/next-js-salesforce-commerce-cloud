@@ -1,66 +1,39 @@
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fvercel%2Fcommerce-sfcc&env=COMPANY_NAME,NEXT_PUBLIC_VERCEL_URL,SFCC_CLIENT_ID,SFCC_ORGANIZATIONID,SFCC_SECRET,SFCC_SHORTCODE,SFCC_SITEID,SITE_NAME,SFCC_REVALIDATION_SECRET&project-name=nextjs-commerce-sfcc&repository-name=nextjs-commerce-sfcc&demo-title=ACME%20Store&demo-description=A%20high-performance%20ecommerce%20store%20built%20with%20Next.js%2C%20Vercel%2C%20and%20Salesforce%20Commerce%20Cloud&demo-url=https%3A%2F%2Fnextjs-salesforce-commerce-cloud.vercel.app%2F)
+# Next.js Commerce for Salesforce Commerce Cloud (SFCC)
 
-# Next.js Commerce + Salesforce Commerce Cloud
+[![GitHub stars](https://img.shields.io/github/stars/Sohranikhan/next-js-salesforce-commerce-cloud?style=social)](https://github.com/Sohranikhan/next-js-salesforce-commerce-cloud/stargazers) [![GitHub forks](https://img.shields.io/github/forks/Sohranikhan/next-js-salesforce-commerce-cloud?style=social)](https://github.com/Sohranikhan/next-js-salesforce-commerce-cloud/network/members)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Radix UI](https://img.shields.io/badge/Radix_UI-161616?style=for-the-badge&logo=radix-ui&logoColor=white)
 
-A high-perfomance, server-rendered Next.js App Router ecommerce application.
+**A production-grade Next.js storefront connected to Salesforce Commerce Cloud.**
 
-This template uses React Server Components, Server Actions, _Suspense_, _useOptimistic_, _use cache_ and more.
+## 📖 Overview
 
-## Providers
+A **Next.js + TypeScript headless storefront for Salesforce Commerce Cloud (SFCC)**, following Vercel's commerce-starter architecture. It connects to SFCC via its APIs (client ID, organisation, site and short-code configuration) and revalidates content on demand, giving you a fast React frontend on top of enterprise commerce.
 
-This version of Next.js Commerce is integrated with Salesforce Commerce Cloud. The integration code for Salesforce Commerce Cloud can be found in the _lib/sfcc_ directory.
+## ✨ Features
 
-For information on other commerce providers, additional details, and the core Next.js Commerce template, please refer to the official [Next.js Commerce repository](https://github.com/vercel/commerce).
+- Next.js App Router storefront with TypeScript
+- Salesforce Commerce Cloud integration (SFCC APIs + on-demand revalidation)
+- Product, collection, search and cart pages
+- Tailwind CSS + Radix UI design system
 
-## Enviroment variables
-
-This project requires the following environment variables for connecting to Salesforce Commerce Cloud:
-
-```
-SFCC_ORGANIZATIONID=""
-SFCC_SHORTCODE=""
-SFCC_SITEID="RefArch"
-SFCC_CLIENT_ID=""
-SFCC_SECRET=""
-SITE_NAME="ACME Store"
-SFCC_REVALIDATION_SECRET=""
-```
-
-- _SFCC_ORGANIZATIONID_: Salesforce Commerce Cloud Organization ID
-- _SFCC_SHORTCODE_: Salesforce Commerce Cloud instance short code
-- _SFCC_SITEID_: ID of the target site
-- _SFCC_CLIENT_ID_: SLAS API Client ID
-- _SFCC_SECRET_: SLAS API Client Secret
-- _SITE_NAME_: User-defined name for the site
-- _SFCC_REVALIDATION_SECRET_: User-defined string for on-demand revalidation
-
-Please refer to the official Salesforce Commerce API documentation for details on how to retrieve these values:
-
-- [Base URL Configuration](https://developer.salesforce.com/docs/commerce/commerce-api/guide/base-url.html)
-- [SLAS Authorization](https://developer.salesforce.com/docs/commerce/commerce-api/guide/authorization-for-shopper-apis.html)
-
-## Store configuration
-
-This project works with a standard Salesforce Commerce Cloud _RefArch_ site with minimal modifications. However, for the homepage to display content correctly, two product categories must be created:
-
-- _hidden-homepage-carousel_: This category populates the main carousel on the homepage
-- _hidden-homepage-featured-items_: This category populates the featured products section on the homepage
-
-Create these two categories and assign products to them within Business Manager.
-
-## Running locally
-
-You will need to use the environment variables defined in _.env.example_ to run Next.js Commerce. It's recommended you use [Vercel Environment Variables](https://vercel.com/docs/concepts/projects/environment-variables) for this, but a _.env_ file is all that is necessary.
-
-> Note: You should not commit your _.env_ file or it will expose secrets that will allow others to control your Salesforce Commerce Cloud store.
-
-1. Install Vercel CLI: _npm i -g vercel_
-2. Link local instance with Vercel and GitHub accounts (creates _.vercel_ directory): _vercel link_
-3. Download your environment variables: _vercel env pull_
+## 🚀 Getting Started
 
 ```bash
-pnpm install
-pnpm dev
+git clone https://github.com/Sohranikhan/next-js-salesforce-commerce-cloud.git
+cd next-js-salesforce-commerce-cloud
+npm install
+# Configure SFCC_* environment variables (see README / Vercel button)
+npm run dev
 ```
 
-Your app should now be running on [localhost:3000](http://localhost:3000/).
+## 🛠️ Tech Stack
+
+Built with **Next.js, TypeScript, React, Tailwind CSS, Radix UI**.
+
+## 🔍 Keywords
+
+Next.js Salesforce Commerce Cloud, SFCC headless storefront, Next.js commerce starter, enterprise e-commerce React.
+
+---
+
+Built by [Amir Sohail](https://github.com/Sohranikhan) · ⭐ Star this repo if you find it useful! · Explore more projects on [my portfolio](https://github.com/Sohranikhan/Amir-Sohail-Full-Stack-Developer-Portfolio).
